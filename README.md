@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey, I'm Mk4Tech 👋
 
-<!--
-**Mk4Tech/Mk4Tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI-assisted builder | experiments, prototypes, and ideas made real
 
-Here are some ideas to get you started:
+I enjoy exploring ideas and turning them into working software. I use AI coding assistants like ChatGPT and Claude to brainstorm, prototype, learn, and iterate.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm exploring
+
+- Building apps, tools, and experiments
+- Learning by making and refining projects
+- Finding useful ways to work with AI coding assistants
+
+You'll find a bit of everything here: experiments, works in progress, and ideas turned into code. I'm always learning and building the next thing.
