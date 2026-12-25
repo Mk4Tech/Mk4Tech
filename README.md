@@ -10,4 +10,10 @@ I enjoy exploring ideas and turning them into working software. I use AI coding 
 - Learning by making and refining projects
 - Finding useful ways to work with AI coding assistants
 
+## Open to
+
+- Freelance projects
+- Developer opportunities
+- Collaborating with other builders
+
 You'll find a bit of everything here: experiments, works in progress, and ideas turned into code. I'm always learning and building the next thing.
